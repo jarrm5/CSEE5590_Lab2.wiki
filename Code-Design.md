@@ -13,3 +13,7 @@ Some bootstrap and the flexbox were used to style the application
 ## Server side coding
 
 To enhance the security of the application, PHP code is used to handle authentication.  Users can register new accounts per session and won't expire until the browser is closed.  Form validation using PHP will let the user know if problems occur during registration or trying to access the BBC news page.
+
+# Tic Tac Toe Game
+## UI Logic Split
+Tic Tac Toe game using angular JS.  The program lets a player play against a really dumb opponent that fills squares horizontally (There is the option to make the opponent unbeatable using min-max algorithm but the code for this is broken at the moment).  The game controller manipulates a 3x3 2D array and dynamically loads each player's move. The game controller is able to detect the state of the game after each move is made and spits out a message at the bottom notifying you.  
